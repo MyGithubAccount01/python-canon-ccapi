@@ -1,7 +1,8 @@
 from pydantic import BaseModel
 from typing import Literal
+from canon_ccapi.models.liveview import LiveView
 from canon_ccapi.models.shooting import ShootingSettings, StringValue
-from canon_ccapi.models.devicestatus import BatteryList, CurrentDirectory, StorageList, Battery, Lens, Temperatur, Temperature
+from canon_ccapi.models.devicestatus import BatteryList, CurrentDirectory, StorageList, Battery, Lens, Temperatur, Temperature, Recordable
 from canon_ccapi.models.common import StringName, StringStartStop, StringValueAbility, StringOnOff
 from canon_ccapi.models.functions import DateTime
 from canon_ccapi.models.registeredname import Copyright, Author
@@ -32,13 +33,14 @@ class PollingStatus(ShootingSettings):
    zoom: StringValueAbility | None = None
 
 
-   movieformat
-   recordable
-   liveview
-   effective_value_av
-   effective_value_tv
-   effective_value_iso
-   effective_value_exposure
-   addedcontents
-   updatedcontents
+   movieformat: StringValueAbility | None = None
+   recordable: Recordable | None = None
+   liveview: LiveView | None = None
+   effective_value_av: StringValueAbility | None = None
+   effective_value_tv: StringValueAbility | None = None
+   effective_value_iso: StringValueAbility | None = None
+   effective_value_exposure: StringValueAbility | None = None
+   addedcontents: list[str] | None = None
+   deletedcontents: list[str] | None = None
+   updatedcontents: list[str] | None = None
 

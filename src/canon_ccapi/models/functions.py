@@ -37,7 +37,7 @@ ViewFinderValue = Literal["1", "3", "off"]
 WIFIConnectionAction = Literal["disconnect"]
 
 class DateTime (BaseModel):
-    date_time: str #Function datetime
+    datetime: str #Function datetime
     dst: bool #Daylight saving time flag
 
 class CardFormat(BaseModel):

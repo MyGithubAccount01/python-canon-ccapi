@@ -2,7 +2,7 @@ from pydantic import BaseModel, Field, model_validator
 from typing import Literal
 
 #4.9.57, 4.9.61, 4.9.64, 4.9.65, 4.9.66, 4.9.67, 4.9.68, 4.9.77
-class StringSetting(BaseModel):
+class StringValueAbility(BaseModel):
     value: str
     ability: list[str]
 
@@ -67,3 +67,8 @@ class XYPosition(BaseModel):
     positionx: int #X coordinate
     positiony: int #Y coordinate
 
+class StringOnOff(BaseModel):
+    status: Literal["on", "off"] #Status of the string setting
+
+class StringStartStop(BaseModel):
+    action: Literal["start", "stop"] #Status of the string setting

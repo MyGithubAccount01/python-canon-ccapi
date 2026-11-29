@@ -1,7 +1,6 @@
 from pydantic import BaseModel, model_validator
 from canon_ccapi.models.common import StringValue, RangeAbility, StringValueAbility
 from typing import Literal
-
     
 class ShootingSettings(BaseModel):
     shootingmode: StringValue | None = None
