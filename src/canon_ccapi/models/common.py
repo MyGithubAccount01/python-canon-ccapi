@@ -52,3 +52,18 @@ class RangedSetting(BaseModel):
 
 class StringName(BaseModel):
     name: str #Name of the string setting
+
+class StringValue(BaseModel):
+    value: str #Value of the string setting
+
+class StringMessage(BaseModel):
+    message: str #Message of the string setting
+
+Action = Literal["start", "stop"]
+class StringAction(BaseModel):
+    action: Action #Action of the string setting
+
+class XYPosition(BaseModel):
+    positionx: int #X coordinate
+    positiony: int #Y coordinate
+

@@ -8,20 +8,8 @@ class ShutterButtonManual(BaseModel):
     action: Literal["release", "half_press", "full_press"]
     af: bool # AF enable/disable
 
-class IgnoreShootingModeDial(BaseModel):
-    status: Literal["on", "off"]
-
-class MovieMode(BaseModel):
-    status: Literal["on", "off"] #Move mode status
-
 class RecordButton(BaseModel):
     action: Literal["start", "stop"] #Movie recording status
-
-#class ZoomAbility(BaseModel):
-#    min: int #Minimum zoom value
-#    max: int #Maximum zoom value
-#    step: int #Zoom step value
-
 
 class DriveFocus(BaseModel):
     value: Literal["near1", "near2", "near3", "far1", "far2", "far3"]

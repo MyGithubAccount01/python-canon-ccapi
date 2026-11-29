@@ -19,10 +19,10 @@ class StorageList(BaseModel):
     name: str # Name of the storage cfex, sd
     url: str | None = None # URL of the storage location
     path: str | None = None # URL of the storage location
-    access_capability: AccessCapability = Field(validation_alias="accesscapability") # Access capability of the storage (readwrite/readonly)
-    max_size: int = Field(validation_alias="maxsize") # Maximum size of the storage
-    space_size: int = Field(validation_alias="spacesize") # Available space in the storage
-    contents_number: int = Field(validation_alias="contentsnumber") # Number of items in the storage
+    accesscapability: AccessCapability = Field(validation_alias="accesscapability") # Access capability of the storage (readwrite/readonly)
+    maxsize: int = Field(validation_alias="maxsize") # Maximum size of the storage
+    spacesize: int = Field(validation_alias="spacesize") # Available space in the storage
+    contentsnumber: int = Field(validation_alias="contentsnumber") # Number of items in the storage
 
     @model_validator(mode="after")
     def validate_location(self):
